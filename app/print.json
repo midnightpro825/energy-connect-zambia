@@ -1,0 +1,836 @@
+{"printStories":[
+  {
+    "sec": "Cover story   /   Kafue",
+    "title": "The last 4.5 kilometres",
+    "deck": "Two solar plants, one buyer and a short stretch of overhead line. The route into Kafue Town substation explains what it takes to turn an investment into a sale of electricity.",
+    "art": "engineers",
+    "L": [
+      "The most revealing figure in the Kafue Solar plans is a distance. From the panels to the grid, it is 4.5 kilometres.",
+      "That is how far a new 33-kilovolt line is designed to carry electricity from two neighbouring solar plants to Kafue Town substation, according to the Dutch development bank FMO. At the other end of the transaction is ZESCO, which has agreed to buy power for 25 years.",
+      "The line is short enough to disappear from a headline about US$52.1 million in financing. Leave it out of the construction schedule and the story changes completely."
+    ],
+    "R": [
+      "A contractor could finish installing every panel on time and still leave the owner waiting to sell its first unit. The line has to be ready. So does the equipment at the receiving end. Then the parties need evidence that the plant can connect and operate as agreed.",
+      "#Who pays for the connection?",
+      "In Kafue, the answer reaches as far as Norway. Globeleq says a Norwegian development grant will pay for part of the connection works and selected upgrades at the ZESCO substation.",
+      "That detail gives a second developer studying the deal a place to start. Before comparing the cost of panels, find out what the nearest substation needs."
+    ],
+    "links": [
+      "fmo",
+      "glob"
+    ],
+    "note": "The financing behind the line continues on page 7.",
+    "cat": "Electricity",
+    "img": "engineers",
+    "x": 73,
+    "page": 5,
+    "slug": "the-last-4-5-kilometres",
+    "mins": 2
+  },
+  {
+    "sec": "Cover story   /   Inside the deal",
+    "title": "What the lenders backed",
+    "deck": "Globeleq announced financial close on 30 September 2026. The figures reveal how the project fits together and where the public record ends.",
+    "art": [
+      "table",
+      "KAFUE SOLAR   /   COMMITMENTS AT FINANCIAL CLOSE",
+      [
+        "Lender",
+        "US$ million",
+        "Share"
+      ],
+      [
+        [
+          "British International Investment",
+          "24.5",
+          "47%"
+        ],
+        [
+          "FMO",
+          "27.6",
+          "53%"
+        ],
+        [
+          "Combined commitment",
+          "52.1",
+          "100%"
+        ]
+      ],
+      "Shares are rounded. The figures cover the two lenders’ commitments, not total construction cost."
+    ],
+    "L": [
+      "Two different capacities appear in Globeleq’s announcement. Both are correct. The panels have a combined peak rating of 56 megawatts under standard test conditions. The alternating-current rating is 40 megawatts, split between two 20 MW plants.",
+      "A reader dividing the lenders’ US$52.1 million commitment by either number might think the result is a construction cost per megawatt. That calculation leaves out a crucial piece of information. The announcement gives the lending commitments without a complete account of all the money going into the project.",
+      "#When can the owner invoice?",
+      "Financial close is the date to put in the financing column of a project tracker. The first sale of electricity needs a separate entry."
+    ],
+    "R": [
+      "Globeleq owns the project. It named Solarcentury Africa and Alensy Energy Solutions Zambia as the construction consortium. ZESCO is the buyer. Each has a different reason to care about the date the substation will be ready.",
+      "For the builder, a delay can leave a specialist testing team waiting on site. For the owner, a month without sales can coincide with interest falling due. For the utility, a planned source of power may be missing from its supply schedule.",
+      "The public release does not say which party would pay for that delay. The answer lies in the contracts. A useful question for the next project briefing would be whether the construction and power sale agreements use the same test for completion. If they differ, the owner needs to know who covers the interval."
+    ],
+    "links": [
+      "glob",
+      "fmo"
+    ],
+    "note": "",
+    "cat": "Investment",
+    "img": "meeting",
+    "x": 58,
+    "page": 7,
+    "slug": "what-the-lenders-backed",
+    "mins": 2
+  },
+  {
+    "sec": "Electricity outlook   /   Data",
+    "title": "Where the extra 436 MW came from",
+    "deck": "Grid-connected solar accounted for all the net growth in Zambia’s installed generating capacity. Chisamba shows how output at one plant changed.",
+    "art": [
+      "bars",
+      "GRID-CONNECTED SOLAR CAPACITY   /   MEGAWATTS",
+      [
+        [
+          "Mid-2025",
+          308.3
+        ],
+        [
+          "Mid-2026",
+          744.3
+        ]
+      ],
+      "MW",
+      "Energy Regulation Board, 2026 Mid-Year Statistical Bulletin, Table 1."
+    ],
+    "L": [
+      "At mid-year 2025, Zambia had 4,106.71 megawatts of installed generating capacity, including off-grid systems. A year later the Energy Regulation Board put the figure at 4,542.71 MW.",
+      "Over the same period, grid-connected solar climbed from 308.30 MW to 744.30 MW. Its share of total installed capacity rose from roughly 7.5% to 16.4%. The board recorded no net change in the other categories in its table.",
+      "At Chisamba, the Energy Regulation Board recorded 90.88 GWh of generation in January to June 2026, compared with 16.48 GWh a year earlier, when the bulletin records generation only for May and June. These figures are for Chisamba alone.",
+      "#The temptation to subtract",
+      "April 2026 brought the highest monthly peak demand in the first half of that year, at 2,844.95 MW. Subtract that figure from installed capacity and a comfortable surplus seems to appear."
+    ],
+    "R": [
+      "There is a problem with that subtraction. A capacity register counts equipment. Demand describes what customers were drawing at a particular time. The register cannot tell us how much water was available to turbines, which units were out for maintenance or how much sunlight reached the panels at that hour.",
+      "A generator commissioned in May counts fully in the June register, even though it contributed nothing in January.",
+      "For a manufacturer considering a second shift, the useful comparison is narrower. Take the hours the new shift would run. For each hour, compare the expected load with the supply a seller will commit to delivering at the factory.",
+      "A supplier who can document that overlap has answered a question the national capacity table was never designed to settle."
+    ],
+    "links": [
+      "erb",
+      "erbGeneration"
+    ],
+    "note": "MW measures power at a point in time. One MW sustained for an hour delivers one megawatt-hour (MWh).",
+    "cat": "Electricity",
+    "img": "solarline",
+    "x": 82,
+    "page": 10,
+    "slug": "where-the-extra-436-mw-came-from",
+    "mins": 2
+  },
+  {
+    "sec": "Project watch   /   Mailo",
+    "title": "One site, three different sums",
+    "deck": "At Mailo, the second phase was already selling electricity when a new loan made headlines. Part of the money was earmarked for work that had already been done.",
+    "art": [
+      "numbers",
+      [
+        [
+          "34.5 MWp",
+          "Phase two added"
+        ],
+        [
+          "59.5 MWp",
+          "Operating after phase two"
+        ],
+        [
+          "US$86.2m",
+          "First financing commitment"
+        ]
+      ],
+      "The financing covers a regional portfolio. MWp denotes the peak rating of the solar panels."
+    ],
+    "L": [
+      "Follow the announcements in order. In October 2026, Solarcentury Africa reported that the second phase of Mailo had completed grid compliance tests and entered commercial operation. The expansion took the site’s operating capacity to 59.5 megawatts peak.",
+      "In November, the company announced a five-year financing facility with Standard Bank South Africa. The first committed amount was US$86.2 million. One use was to repay a short-term loan that had helped build the company’s first group of solar plants. Another was to finance the next phase at Mailo.",
+      "For a local contractor scanning the announcement for work, those uses are quite different. Repaying an existing loan does not create another order for panels."
+    ],
+    "R": [
+      "#How much is available?",
+      "The agreement also allows the facility to grow to US$370 million. Solarcentury describes that additional capacity as uncommitted. A developer would need further lender commitments to access the full amount.",
+      "Even the initial US$86.2 million covers more than one use. The announcement does not provide a separate construction budget for Mailo’s next phase.",
+      "The most useful inquiry for a supplier is therefore a modest one. Which part of the next phase has a funded order, who holds that order and when will the buyer invite quotations?",
+      "The operating plant gives Mailo a track record. The next phase will have to earn its own entry in the generation figures."
+    ],
+    "links": [
+      "mailo",
+      "loan"
+    ],
+    "note": "Project status reflects the cited announcements. The final size of the wider development remains subject to confirmation.",
+    "cat": "Investment",
+    "img": "solar",
+    "x": 55,
+    "page": 12,
+    "slug": "one-site-three-different-sums",
+    "mins": 2
+  },
+  {
+    "sec": "Transmission   /   Regional trade",
+    "title": "The long way to the border",
+    "deck": "A transmission project named for Zambia and Tanzania has an important stretch entirely within Zambia. It runs from Pensulo to Mpika.",
+    "art": "river",
+    "L": [
+      "One of the telling details in ZESCO’s invitation to bidders for the Zambia–Tanzania Interconnector Project was a word easily missed in the contract title. The utility wanted a second circuit.",
+      "The March 2025 notice specified 186 kilometres of 330-kilovolt overhead line between Pensulo and Mpika, with work at both substations. A border crossing can only carry power as far as the network on either side can take it.",
+      "The World Bank announced US$292 million in grant financing for the wider project in January 2025. The package covers a broader undertaking than this one stretch of line."
+    ],
+    "R": [
+      "#A route in either direction",
+      "The attraction for Zambia is the possibility of buying from a different set of generators when local supply is tight. In another season, a producer here may want to sell north. The project is intended to link the eastern and southern African power pools.",
+      "Zambia already has an example of regional trade. Copperbelt Energy Corporation buys electricity from regional suppliers and the southern pool for mines in the Democratic Republic of Congo.",
+      "Each trade will still need a willing seller, a buyer and space on the network at the same hour. Who gets the use of that space on a dry October evening? The answer starts with the terms of access to the grid."
+    ],
+    "links": [
+      "wb",
+      "zes",
+      "trade"
+    ],
+    "note": "The tender describes planned works. It does not establish that the interconnector has entered service.",
+    "cat": "Infrastructure",
+    "img": "grid",
+    "x": 30,
+    "page": 14,
+    "slug": "the-long-way-to-the-border",
+    "mins": 2
+  },
+  {
+    "sec": "Policy   /   Open access",
+    "title": "Who gets room on the grid?",
+    "deck": "A factory has found a generator willing to sell. Now the two sides need to establish whether the network can carry the agreed power during the shift that matters.",
+    "art": [
+      "steps",
+      "THE ROUTE TO A SUPPLY AGREEMENT",
+      [
+        [
+          "01",
+          "The buyer",
+          "Specify demand by hour and delivery point."
+        ],
+        [
+          "02",
+          "The network",
+          "Assess available capacity and upgrades."
+        ],
+        [
+          "03",
+          "The contract",
+          "Allocate charges, losses and interruptions."
+        ]
+      ],
+      "Commercial questions for the parties. Formal requirements depend on the transaction."
+    ],
+    "L": [
+      "Consider two factories that each want to buy two megawatts. One wants power at lunchtime. The other needs it while the local network is already heavily loaded. The applications may look identical on the first page and quite different by the time the network operator reaches the schedule.",
+      "Zambia’s 2024 Electricity (Open Access) Regulations ask applicants to specify the hours and times for which they want access. The rules also call for information about metering, communications and the proposed trading partner.",
+      "For consumers, regulation 5 sets a consumption capacity threshold of at least 1 MW among its qualifying conditions. Meeting that threshold alone cannot settle whether a particular route is available."
+    ],
+    "R": [
+      "#What the operator examines",
+      "Available capacity, existing users and the need for network reinforcement all enter the assessment. A factory could receive a commercially attractive offer from a generator and still need to budget for works before the first delivery.",
+      "Wheeling is the use of another party’s network to carry electricity between seller and buyer. A purchaser comparing offers should establish which charges the seller has included and where the parties will measure delivery.",
+      "One question belongs in the first meeting. If the requested route is unavailable at six in the evening, can the factory change its schedule, or will it have to pay someone else to cover the shift?"
+    ],
+    "links": [
+      "access"
+    ],
+    "note": "Regulations 5–10 provide the starting point. Confirm current eligibility and site-specific terms with the relevant network provider.",
+    "cat": "Infrastructure",
+    "img": "solarline",
+    "x": 80,
+    "page": 17,
+    "slug": "who-gets-room-on-the-grid",
+    "mins": 2
+  },
+  {
+    "sec": "Mining   /   Electricity procurement",
+    "title": "The price of the night shift",
+    "deck": "A cheap daytime offer can leave a mine with an expensive evening. Put both proposals against the same 24-hour load and the ranking can change.",
+    "art": "mine",
+    "L": [
+      "Imagine a mine drawing a steady 10 MW. Its daily requirement is 240 MWh. A seller offers 10 MW for eight daytime hours at US$60 per MWh. On the purchasing manager’s desk sits a second proposal for round-the-clock supply at US$90 per MWh.",
+      "The first offer covers 80 MWh and costs US$4,800. The mine must still find 160 MWh. At US$110 per MWh, that balance costs US$17,600, bringing the day’s bill to US$22,400.",
+      "The second supplier would charge US$21,600 for the full day. The offer with the higher headline price saves US$800."
+    ],
+    "R": [
+      "#The price that changes the answer",
+      "After the daytime purchase, the mine has US$16,800 left to match the all-day offer. Divide that sum by the remaining 160 MWh. At US$105 per MWh for the balance, the two bids tie.",
+      "In a real tender, the buyer would also need comparable terms for network charges, losses and interruptions. A mill able to move some work into the afternoon could change the result again.",
+      "That makes the shift supervisor a useful addition to the next procurement meeting. Moving an hour of production may be worth more than a discount on the daytime tariff."
+    ],
+    "links": [],
+    "note": "Illustrative bids and a constant load. The prices do not represent actual mine contracts or published Zambian tariffs.",
+    "cat": "Electricity",
+    "img": "mine",
+    "x": 52,
+    "page": 19,
+    "slug": "the-price-of-the-night-shift",
+    "mins": 1
+  },
+  {
+    "sec": "Storage   /   Buying a battery",
+    "title": "The fourth hour is the test",
+    "deck": "Both suppliers offer 10 MW. One battery can sustain that output for twice as long. Which one earns its keep depends on the job the customer needs it to do.",
+    "art": "battery",
+    "L": [
+      "A factory wants to keep a 10 MW production line running from six until ten in the evening. A bidder proposes a 10 MW battery. The power rating answers the first question. Can the battery carry the load? The next question is how long it can carry it.",
+      "If the unit delivers 20 megawatt-hours at the factory meter, it will cover two hours at full load. The four-hour shift needs 40 MWh. At eight o’clock the smaller battery has finished its work, with half a shift still to go.",
+      "That same battery might suit a different factory whose demand falls to 5 MW for the entire evening."
+    ],
+    "R": [
+      "#Where is the guarantee measured?",
+      "A quotation may describe energy inside the battery while the buyer cares about energy delivered after conversion and the system’s own consumption. Agree on the measurement point, the operating conditions and the year of the guarantee.",
+      "Then price the next charge. At an assumed round-trip efficiency of 85%, delivering 40 MWh requires about 47.1 MWh of input over a complete cycle. Someone has to buy or generate those extra units.",
+      "Ask each supplier to price the same four hours at the same meter in year ten. The answers may reveal a future equipment purchase missing from the original comparison."
+    ],
+    "links": [
+      "nrel"
+    ],
+    "note": "Worked example. The 85% efficiency assumption is illustrative. Actual performance depends on the system and operating conditions.",
+    "cat": "Infrastructure",
+    "img": "battery",
+    "x": 45,
+    "page": 21,
+    "slug": "the-fourth-hour-is-the-test",
+    "mins": 2
+  },
+  {
+    "sec": "Company results   /   CEC Renewables",
+    "title": "Itimpi II changes the accounts",
+    "deck": "As a new solar plant entered service, the company’s capital spending fell and the electricity it generated nearly doubled. The two movements belong to the same story.",
+    "art": [
+      "table",
+      "CEC RENEWABLES   /   SIX MONTHS TO 30 JUNE",
+      [
+        "Portfolio measure",
+        "2025",
+        "2026"
+      ],
+      [
+        [
+          "Generation (GWh)",
+          "80.75",
+          "158.78"
+        ],
+        [
+          "Revenue (US$ million)",
+          "4.657",
+          "9.555"
+        ],
+        [
+          "Capital expenditure (US$ million)",
+          "42.075",
+          "16.617"
+        ]
+      ],
+      "CEC Renewables, unaudited interim results published 11 September 2026."
+    ],
+    "L": [
+      "For a supplier, the most interesting figure in the half-year results of CEC Renewables may be the one going backwards. The company spent US$16.6 million on capital projects in the six months to June 2026, down from US$42.1 million a year earlier.",
+      "The explanation sits at Itimpi. The company said it commissioned the second solar plant there during the period, taking its installed solar portfolio from 94 MW to 230 MW. As the main construction work wound down, the plant began contributing to production.",
+      "The portfolio generated 78.03 gigawatt-hours more than it had in the first half of 2025. That is the increase across the business. The accounts do not assign every additional unit to Itimpi II."
+    ],
+    "R": [
+      "#A different customer emerges",
+      "A contractor selling construction work would want to know when the next site will break ground. A firm offering spare parts, monitoring or maintenance has a different opening. It can ask which equipment is now under warranty, how quickly faults must be resolved and which components the operator plans to keep in stock.",
+      "An investor should take similar care with the reporting period. A unit commissioned partway through a half-year has fewer generating days than one already running in January.",
+      "Before projecting the next six months, ask for the commissioning date, monthly generation and sales by site. Doubling one half-year total loses precisely the detail that made these results interesting."
+    ],
+    "links": [
+      "cec",
+      "it"
+    ],
+    "note": "",
+    "cat": "Electricity",
+    "img": "solar",
+    "x": 53,
+    "page": 24,
+    "slug": "itimpi-ii-changes-the-accounts",
+    "mins": 2
+  },
+  {
+    "sec": "Investment   /   Chimpili",
+    "title": "Inside the US$80 million mandate",
+    "deck": "Anzana has chosen a bank to arrange debt for a northern Zambian hydropower project. The route from river to mine explains the work still facing the deal team.",
+    "art": [
+      "numbers",
+      [
+        [
+          "27 MW",
+          "Proposed Chimpili plant"
+        ],
+        [
+          "US$80m",
+          "Upper limit of the mandate"
+        ],
+        [
+          "8 Dec 2026",
+          "Appointment announced"
+        ]
+      ],
+      "Anzana Electric Group’s announcement identifies First Quantum Minerals as the expected long-term buyer."
+    ],
+    "L": [
+      "In a financing announcement, the verb can be worth more than the number. On 8 December 2026, Anzana Electric Group said it had appointed Absa Bank Limited to arrange and underwrite up to US$80 million in debt for Chimpili Hydropower.",
+      "That gives the developer a bank to work with on the financing. The announcement leaves open a question that matters to a contractor waiting for a mobilisation payment. When will the first drawdown be available?",
+      "The proposed 27 MW plant is one of several that Anzana plans to develop to supply First Quantum Minerals. Power would reach the mining operations over ZESCO’s network under a wheeling arrangement."
+    ],
+    "R": [
+      "#Start with the river",
+      "A run-of-river plant depends on the flow available to it. A credit team will want to see how generation changes through the year and what happens to receipts in a dry period. The mine may still need the same supply when the river runs low.",
+      "That leaves three linked questions. What volume will the mine commit to buying? Who supplies any shortfall? Who absorbs the cost if transmission is interrupted?",
+      "Anzana and First Quantum’s wider ambition is up to 50 MW by 2030. Chimpili forms part of that plan. Counting both figures as separate projects would put 27 MW into the pipeline twice."
+    ],
+    "links": [
+      "anz",
+      "access"
+    ],
+    "note": "The mandate is a financing milestone. The cited announcement does not establish financial close or a loan disbursement.",
+    "cat": "Investment",
+    "img": "dam",
+    "x": 47,
+    "page": 26,
+    "slug": "inside-the-us-80-million-mandate",
+    "mins": 2
+  },
+  {
+    "sec": "Investment   /   The credit file",
+    "title": "When 1.50 times is too little",
+    "deck": "A power project can earn enough to repay its loan over a full year and still run short on the first payment date. The timing of the receipts tells the story.",
+    "art": [
+      "table",
+      "ILLUSTRATION   /   CASH FLOW IN US$ MILLION",
+      [
+        "Period",
+        "Cash available",
+        "Debt due",
+        "Cover"
+      ],
+      [
+        [
+          "First six months",
+          "1.50",
+          "2.00",
+          "0.75×"
+        ],
+        [
+          "Second six months",
+          "4.50",
+          "2.00",
+          "2.25×"
+        ],
+        [
+          "Full year",
+          "6.00",
+          "4.00",
+          "1.50×"
+        ]
+      ],
+      "A fictional project with two equal instalments. Figures exclude opening reserves and new funding."
+    ],
+    "L": [
+      "The project sponsor has a persuasive opening slide. Six million dollars will be available to pay US$4 million in annual principal and interest. The debt service coverage ratio, or DSCR, is 1.50 times. The annual cushion looks generous at US$2 million.",
+      "Now move the meeting to the day before the first instalment. The company has US$1.5 million available. The lender expects US$2 million. The problem is a US$500,000 shortfall, and the strongest months of production are still ahead.",
+      "In this illustration the project has no cash carried forward. A reserve of US$500,000 would just bridge that first gap, leaving nothing for a further delay."
+    ],
+    "R": [
+      "#What caused the gap?",
+      "If output follows a predictable seasonal pattern, the borrower can ask whether repayment dates and amounts could follow it too. If a buyer is paying late, reshaping the loan may simply postpone the next cash shortage.",
+      "A more revealing test takes the largest expected receipt in the first period and moves it beyond the payment date. Then check which account funds the instalment, whether the borrower can draw from it and how long replenishment takes.",
+      "Ask for one extra page at the credit meeting. It should show cash on hand immediately before each payment, the payment itself and the balance immediately afterwards. A year-end ratio cannot show the lowest point between those dates."
+    ],
+    "links": [
+      "ppp"
+    ],
+    "note": "DSCR equals cash available for debt service divided by scheduled principal and interest for the same period.",
+    "cat": "Investment",
+    "img": "meeting",
+    "x": 66,
+    "page": 28,
+    "slug": "when-1-50-times-is-too-little",
+    "mins": 2
+  },
+  {
+    "sec": "Contracts   /   Receivables",
+    "title": "The missing month of cash",
+    "deck": "A solar plant issues its first invoice in April. Its first collection arrives in July. How much money does it need to keep operating in between?",
+    "art": [
+      "table",
+      "ILLUSTRATION   /   MONTH-END CASH MOVEMENTS",
+      [
+        "Month",
+        "Cash in",
+        "Costs paid",
+        "Closing cash"
+      ],
+      [
+        [
+          "April",
+          "K0",
+          "K180,000",
+          "K220,000"
+        ],
+        [
+          "May",
+          "K0",
+          "K180,000",
+          "K40,000"
+        ],
+        [
+          "June",
+          "K0",
+          "K180,000",
+          "–K140,000"
+        ],
+        [
+          "July",
+          "K300,000",
+          "K180,000",
+          "–K20,000"
+        ]
+      ],
+      "Opening cash of K400,000. Negative figures show the funding gap before any borrowing or new equity."
+    ],
+    "L": [
+      "For three months, a fictional solar company has delivered electricity worth K300,000 a month. It has paid staff and contractors, met its insurance bills and kept the site running. Its sales ledger shows K900,000. Its buyer has yet to pay the first invoice.",
+      "At K180,000 of cash costs a month, the business runs through its opening balance in June. Even the arrival of the April payment in July leaves a small deficit once July’s bills are paid.",
+      "The table assumes one collection in July and no debt instalments, tax or capital spending. Actual cash needs could be higher if payments fall early in the month."
+    ],
+    "R": [
+      "#When does the clock start?",
+      "An invoice dated 30 April may sit on a desk while two parties reconcile their meter records. If the payment period starts only after acceptance, the date on the invoice tells the lender very little.",
+      "It is worth following a sample bill through the buyer’s process. Who confirms the meter reading? Can the buyer pay the undisputed amount while the parties settle the balance? When does the bank receive cleared funds?",
+      "A developer preparing for the first sale can rehearse that sequence with both finance teams. It costs less to find an unsigned approval form in a rehearsal than to discover it on payday."
+    ],
+    "links": [
+      "ppp"
+    ],
+    "note": "All amounts and dates are illustrative. No individual utility’s payment history is implied.",
+    "cat": "Investment",
+    "img": "engineers",
+    "x": 76,
+    "page": 31,
+    "slug": "the-missing-month-of-cash",
+    "mins": 2
+  },
+  {
+    "sec": "Supply chain   /   Contractors",
+    "title": "The line ends at both substations",
+    "deck": "A tender for 186 kilometres of transmission line also asks for work at two substations. For a subcontractor, those few words can change the price of the job.",
+    "art": [
+      "steps",
+      "INSIDE A CONTRACTOR’S QUOTATION",
+      [
+        [
+          "01",
+          "Delivery",
+          "Where does the buyer take custody of the equipment?"
+        ],
+        [
+          "02",
+          "Acceptance",
+          "Who witnesses the tests and signs the certificate?"
+        ],
+        [
+          "03",
+          "Payment",
+          "Which document starts the payment period?"
+        ]
+      ],
+      "Illustrative subcontract questions prompted by a public ZESCO procurement notice."
+    ],
+    "L": [
+      "A supplier can quote a delivered price for equipment with reasonable confidence. A promise to stay until the last test is complete has a more uncertain cost. The difference may be several weeks of accommodation, transport and idle specialist labour.",
+      "Consider ZESCO’s 2025 notice for the second Pensulo–Mpika circuit. It grouped design, supply and installation with associated work at both substations. The wording is useful long after the tender date because it shows how several trades can depend on the same handover.",
+      "The notice describes the overall package. A smaller firm needs the main contractor to identify precisely where its own responsibility begins and ends."
+    ],
+    "R": [
+      "#The cost of a return visit",
+      "Suppose a testing crew arrives when promised, but another contractor has yet to finish the work it needs to inspect. Is the crew expected to wait, return at its own expense or charge an agreed daily rate? Those are three different prices for the same technical task.",
+      "A supplier can make the choice visible in the quotation. State how many visits the price includes, how much notice the client must give and what happens when a test cannot proceed.",
+      "The buyer benefits too. Two bids that once appeared far apart may be much closer when both include the same days on site and the same duty to return."
+    ],
+    "links": [
+      "zes"
+    ],
+    "note": "This article examines an earlier procurement notice. It is not an invitation to bid.",
+    "cat": "Infrastructure",
+    "img": "grid",
+    "x": 23,
+    "page": 33,
+    "slug": "the-line-ends-at-both-substations",
+    "mins": 2
+  },
+  {
+    "sec": "Commercial solar   /   Buying guide",
+    "title": "A roof with two price tags",
+    "deck": "The same rooftop panel can save a shopkeeper money in two different ways. Which one matters most depends on what is running downstairs when the sun is out.",
+    "art": "tech",
+    "L": [
+      "Take a shop that generates 100 kilowatt-hours of solar electricity on a clear day. Its fridges, lights and other equipment use 70 of those units as the panels produce them. If the remaining 30 go to the grid, the owner has two entries to make in the accounts.",
+      "The first 70 units displace purchases. Their value depends on what the shop would otherwise have paid for that electricity. The exported units belong in a separate calculation using the credit available under the shop’s agreement.",
+      "A quotation that values all 100 units at the shop’s purchase tariff quietly assumes every unit earns the same amount."
+    ],
+    "R": [
+      "#Try a different trading day",
+      "On Sunday the shop closes early. Its daytime consumption falls to 40 units while generation stays at 100. In this example, with no battery, exports double to 60 units. The panels have performed just as well. The financial result may be different.",
+      "Give the installer a typical weekday, a Saturday and a day when the premises are closed. Ask for separate estimates of electricity used on site and electricity sent to the grid for each day.",
+      "Then ask how the quotation treats a day when the grid is down. A business buying backup needs a separate description of which appliances will stay on and for how long."
+    ],
+    "links": [
+      "meter",
+      "net"
+    ],
+    "note": "Illustration only. A kilowatt-hour (kWh) is one unit of electrical energy. Actual exports depend on the approved connection.",
+    "cat": "Electricity",
+    "img": "roof",
+    "x": 60,
+    "page": 35,
+    "slug": "a-roof-with-two-price-tags",
+    "mins": 2
+  },
+  {
+    "sec": "Regulation   /   Net metering",
+    "title": "Before you count the credit",
+    "deck": "An export rate can look like an easy way to value surplus rooftop power. The regulator’s own schedule gives a good reason to read the next line.",
+    "art": [
+      "table",
+      "HISTORICAL EXAMPLE   /   ZAMBIA’S 2026 SCHEDULE",
+      [
+        "Item",
+        "Published amount"
+      ],
+      [
+        [
+          "Reference tariff",
+          "K1.35 per kWh"
+        ],
+        [
+          "Distribution use-of-system charge",
+          "Up to K0.66 per kWh"
+        ],
+        [
+          "Single-phase prepaid meter, base cost",
+          "K4,440"
+        ]
+      ],
+      "Energy Regulation Board, 31 December 2025, Tables 1 and 2. These figures apply to the 2026 schedule."
+    ],
+    "L": [
+      "The Energy Regulation Board’s 2026 reference tariff would put a headline value of K135 on 100 exported units. That was only the first line of the calculation. The same notice identified a distribution charge of up to K0.66 a unit.",
+      "At the maximum charge, K66 would come off that K135 in a simple two-line illustration. The balance would be K69. A customer needs the actual terms of the account to know how a credit appears on the bill and when it can be used.",
+      "The distinction matters most to a business expecting to send much of its daytime output to the grid."
+    ],
+    "R": [
+      "#A cost before the first export",
+      "The regulator’s schedule also listed a meter cost for each customer category. For a single-phase prepaid customer, the base meter amount alone was K4,440. Separate items covered labour and transport. A quote that includes the meter may still omit part of the connection bill.",
+      "For a 2027 purchase, request the applicable schedule and a written estimate for the premises. The figures above illustrate a previous tariff year.",
+      "One useful test is to ask the supplier to show a sample bill alongside its proposed savings. The owner should be able to follow one exported unit from the meter to the credit without making a guess about the rate."
+    ],
+    "links": [
+      "net",
+      "meter"
+    ],
+    "note": "The K69 illustration assumes the maximum 2026 charge applies to every exported unit. It is not a 2027 tariff quotation.",
+    "cat": "Electricity",
+    "img": "solarline",
+    "x": 79,
+    "page": 38,
+    "slug": "before-you-count-the-credit",
+    "mins": 2
+  },
+  {
+    "sec": "Small business   /   Chinsali",
+    "title": "When selling out by noon is bad news",
+    "deck": "A power cut can cost a fish trader money before a single fish spoils. How much lost business could a solar freezer bring back?",
+    "art": "fish",
+    "L": [
+      "Imagine a trader who usually sells 40 bream a day. Unsure how long the power will stay on, she buys just 20. By lunchtime, she has sold the last one.",
+      "Her cashbook records 20 sales. It has no entry for the customers who turn up at two o’clock and find an empty stall.",
+      "In June 2024, researchers asked 19 fresh fish suppliers in Chinsali District how they coped with load shedding. Eight said they cut back on stock, the most common response in the study, published in April 2026.",
+      "Customers were doing their own sums. Of 169 consumers surveyed, 76 bought smaller quantities. Another 47 switched to dried or smoked fish."
+    ],
+    "R": [
+      "A shopper with a warm fridge may have little use for a second fish at lunchtime. She might gladly buy one on her way home from work.",
+      "#A second business in the freezer",
+      "In Chipangali District, Eastern Province, the PAZESA co-operative bought two solar freezers with support from a grant that also covered other equipment. The women began making ice blocks and freezits to sell to their neighbours, UNDP Zambia reports.",
+      "The account gives no separate earnings figure for the freezers. A trader buying on credit needs her own test. How many customers asking for fish after lunch would actually come back and pay?"
+    ],
+    "links": [
+      "fish",
+      "undp"
+    ],
+    "note": "The trader is fictional. The Chinsali survey and the PAZESA co-operative are separate accounts. See the calculation on page 43.",
+    "cat": "Electricity",
+    "img": "fish",
+    "x": 41,
+    "page": 40,
+    "slug": "when-selling-out-by-noon-is-bad-news",
+    "mins": 2
+  },
+  {
+    "sec": "Small business   /   The investment test",
+    "title": "Six more fish a day",
+    "deck": "The trader’s best piece of market research may be a second column in her cashbook. Leave it open after the last fish sells.",
+    "art": [
+      "table",
+      "A SOLAR FREEZER   /   ILLUSTRATIVE MONTHLY BREAK-EVEN",
+      [
+        "Item",
+        "Without ice savings",
+        "With ice savings"
+      ],
+      [
+        [
+          "Instalment and upkeep",
+          "K900",
+          "K900"
+        ],
+        [
+          "Ice purchases avoided",
+          "K0",
+          "K300"
+        ],
+        [
+          "Amount left to cover",
+          "K900",
+          "K600"
+        ],
+        [
+          "Extra fish per trading day",
+          "6",
+          "4"
+        ]
+      ],
+      "Assumes 25 trading days and K6 left from each additional fish after direct costs."
+    ],
+    "L": [
+      "The trader in our example keeps K6 from the sale of each additional bream after paying for the fish, transport and other direct costs. The freezer costs K900 a month in instalments and upkeep. That leaves her looking for 150 extra sales a month, or six a day.",
+      "If the freezer also saves K300 a month on ice, four additional fish a day will cover the balance. She should count only the ice she will actually stop buying. She may still need some to bring fish from the supplier.",
+      "Those four fish must be genuinely new sales. A customer who collects a fish at five instead of buying the same one at noon adds nothing to the day’s margin."
+    ],
+    "R": [
+      "#A fortnight at the stall",
+      "For the next two weeks, write down the time the last fish sells and how many customers ask for more. Offer to take orders for collection the following evening. Count the orders that turn into paid sales, then compare the full day’s total with a similar trading day.",
+      "Try the calculation again if the supplier raises prices. At K4 left from each fish, even with the ice saving, the target climbs back to six a day.",
+      "A busy stall at closing time is encouraging. The stronger evidence is a run of cashbook entries showing extra margin when the instalment is due."
+    ],
+    "links": [],
+    "note": "A worked example, not a freezer quotation. Include any deposit, finance fees and replacement costs before making an investment decision.",
+    "cat": "Investment",
+    "img": "fish",
+    "x": 47,
+    "page": 43,
+    "slug": "six-more-fish-a-day",
+    "mins": 2
+  }
+],
+"references":{
+  "fmo": [
+    "FMO",
+    "Globeleq Kafue Solar Limited · 19 January 2026",
+    "https://www.fmo.nl/project-detail/65874"
+  ],
+  "glob": [
+    "Globeleq",
+    "Kafue Solar financial close · 30 September 2026",
+    "https://globeleq.com/globeleq-reaches-financial-close-on-kafue-solar-in-zambia/"
+  ],
+  "erb": [
+    "Energy Regulation Board",
+    "2026 Mid-Year Statistical Bulletin · Tables 1–2 and Figure 1",
+    "https://www.erb.org.zm/wp-content/uploads/files/statBullet2026.pdf#page=12"
+  ],
+  "erbGeneration": [
+    "Energy Regulation Board",
+    "2026 Mid-Year Statistical Bulletin, Table 5",
+    "https://www.erb.org.zm/wp-content/uploads/files/statBullet2026.pdf#page=13"
+  ],
+  "mailo": [
+    "Solarcentury Africa",
+    "Mailo phase two enters commercial operation · October 2026",
+    "https://solarcenturyafrica.com/en/articles/second-phase-of-the-mailo-solar-power-plant"
+  ],
+  "loan": [
+    "Solarcentury Africa",
+    "Standard Bank regional financing · November 2026",
+    "https://solarcenturyafrica.com/en/articles/sca-signs-dept-facility-with-standard-bank-south-africa"
+  ],
+  "wb": [
+    "World Bank",
+    "Zambia–Tanzania Interconnector Project · 20 January 2025",
+    "https://www.worldbank.org/en/news/press-release/2025/01/20/zambia-afe-to-benefit-from-expanded-access-to-affordable-energy-thanks-to-increased-power-transmission-with-tanzania"
+  ],
+  "zes": [
+    "ZESCO",
+    "Pensulo–Mpika procurement notice · 3 March 2025",
+    "https://zesco.co.zm/assets/documents/procurement_tenders/ZM-ZESCO-466150-CW-RFB.pdf"
+  ],
+  "trade": [
+    "Copperbelt Energy Corporation",
+    "Regional Power Trading · company overview",
+    "https://www.cec.com.zm/regional-power-trading-business/"
+  ],
+  "access": [
+    "Republic of Zambia",
+    "Electricity (Open Access) Regulations, 2024 · regulations 5–10",
+    "https://www.erb.org.zm/wp-content/uploads/SI-40-of-2024-Electricity-Open-Access-Regulations.pdf"
+  ],
+  "nrel": [
+    "NREL and USAID",
+    "Grid-Scale Battery Storage · technical guide, 2019",
+    "https://www.nrel.gov/docs/fy19osti/74426.pdf"
+  ],
+  "cec": [
+    "CEC Renewables",
+    "Unaudited results for the six months to 30 June 2026",
+    "https://www.cec.com.zm/cec-renewables-unaudited-results-for-the-half-year-period-to-30-june-2026/"
+  ],
+  "it": [
+    "Copperbelt Energy Corporation",
+    "Generation milestones · Riverside and Itimpi",
+    "https://www.cec.com.zm/about-us/milestones/"
+  ],
+  "anz": [
+    "Anzana Electric Group",
+    "Absa mandate for Chimpili · 8 December 2026",
+    "https://www.anzana.com/news-updates/anzana-electric-group-appoints-absa-to-arrange-up-to-us80-million-for-zambian-hydropower-project-supplying-the-lobito-corridor"
+  ],
+  "ppp": [
+    "World Bank",
+    "Project finance transactions · debt service cover",
+    "https://ppp.worldbank.org/financing/issues-in-project-financed-transactions"
+  ],
+  "net": [
+    "Energy Regulation Board",
+    "Net metering tariff and fees for 2026 · 31 December 2025",
+    "https://www.erb.org.zm/wp-content/uploads/PressStatements/Press-Statement-Approved-Net-Metering-Tariffs-for-2026.pdf"
+  ],
+  "meter": [
+    "ZESCO",
+    "Net metering customer portal and application documents",
+    "https://netmetering.zesco.co.zm/"
+  ],
+  "fish": [
+    "Kambili and colleagues",
+    "Chinsali fish market survey · April 2026, sections 3.4 and 3.6",
+    "https://doi.org/10.1002/aff2.70246"
+  ],
+  "undp": [
+    "UNDP Zambia",
+    "Sun, Soil, and Something New · 19 April 2026",
+    "https://www.undp.org/zambia/stories/sun-soil-and-something-new"
+  ],
+  "expo": [
+    "AME Trade",
+    "ZIMEC 2027 · organiser’s event listing for Kitwe",
+    "https://ametrade.org/event/zimec-2026/"
+  ]
+}}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 190">
+<defs>
+ <linearGradient id="glass" x2="1" y2=".4"><stop stop-color="#2f79be"/><stop offset=".34" stop-color="#143f86"/><stop offset=".6" stop-color="#377cc0"/><stop offset=".8" stop-color="#163572"/><stop offset="1" stop-color="#0a2451"/></linearGradient>
+ <pattern id="cells" width="32" height="39" patternUnits="userSpaceOnUse"><path d="M4 0h24l4 4v31l-4 4H4l-4-4V4Z" fill="none" stroke="#9fcfff" stroke-width="1.6"/><path d="M8 0v39m8 0V0m8 0v39" fill="none" stroke="#c8e3ff" stroke-width=".6" opacity=".9"/></pattern>
+ <g id="panel"><path d="M0 0h256v156H0Z" fill="url(#glass)" stroke="#eff5fc" stroke-width="6"/><rect width="256" height="156" fill="url(#cells)"/><path d="M128 0v156M0 78h256" fill="none" stroke="#efefef" stroke-width="3"/></g>
+</defs>
+<circle cx="199" cy="136" r="118" fill="#fff6be"/>
+<g stroke="#fff6be" stroke-width="4" opacity=".82"><circle cx="199" cy="136" r="130" fill="none"/><circle cx="199" cy="136" r="145" fill="none"/></g>
+<g transform="matrix(.83 -.15 .48 .78 19 117)"><use href="#panel"/></g>
+<g transform="matrix(.95 -.18 .53 .95 170 60)"><path d="M0 0h256v156H0Z" fill="#091f42" stroke="#0f294d" stroke-width="13"/><use href="#panel"/></g>
+<path d="M267 6l3 33 30 4-30 3-3 33-4-33-30-3 30-4z" fill="white"/>
+</svg>

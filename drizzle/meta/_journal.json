@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1797188840662,
+      "tag": "0000_round_chronomancer",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1797189446782,
+      "tag": "0001_careful_starfox",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1797197127410,
+      "tag": "0002_bouncy_omega_flight",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1797200916373,
+      "tag": "0003_fair_longshot",
+      "breakpoints": true
+    }
+  ]
+}

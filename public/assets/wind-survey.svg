@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 220"><defs>
+<linearGradient id="s" x2="0" y2="1"><stop stop-color="#72cce2"/><stop offset="1" stop-color="#d6f6f3"/></linearGradient>
+<g id="t"><path d="M-3 0h6l4 180H-7Z" fill="#537e95"/><path d="M-3 0h4l2 180H-7Z" fill="white"/>
+<g fill="white" stroke="#4a93a8" stroke-width="1"><path id="blade" d="M0 0Q-17-14 4-101L5-15 1 0Z"/><use href="#blade" transform="rotate(120)"/><use href="#blade" transform="rotate(240)"/><circle r="7"/></g></g>
+</defs>
+<rect width="580" height="220" fill="url(#s)"/>
+<path d="M0 115q248-90 370 0t210-22M0 128q248-90 370 0t210-22M0 141q248-90 370 0t210-22" fill="none" stroke="#e2fdfc" stroke-width="1.4"/>
+<path d="M0 151Q150 89 274 147Q496 87 580 125V220H0Z" fill="#80bcc7"/>
+<path d="M0 166Q329 102 580 130V220H0Z" fill="#5c9fa8"/>
+<use href="#t" transform="translate(476 95) scale(.41) rotate(0)"/><use href="#t" transform="translate(176 94) scale(.54)"/>
+<path d="M0 174Q189 136 261 164T580 130V220H0Z" fill="#227587"/>
+<use href="#t" transform="translate(381 103) scale(.68)"/>
+<g transform="translate(276 75)"><path d="M-3 0h7l5 160H-8Z" fill="#4c7991"/><path d="M-3 0h3l4 160H-8Z" fill="white"/><g transform="rotate(-42)"><use href="#blade" fill="white"/><use href="#blade" fill="white" transform="rotate(120)"/><use href="#blade" fill="white" transform="rotate(240)"/><circle r="8" fill="#ff7947" stroke="white" stroke-width="3"/></g></g>
+<path d="M0 193Q250 228 580 161V220H0Z" fill="#105268"/>
+</svg>

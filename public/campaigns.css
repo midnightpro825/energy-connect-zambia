@@ -1,0 +1,126 @@
+/* Advertising is kept separate from editorial cards. */
+.spot{position:relative;min-width:0;container-type:inline-size;font:400 1rem/1.4 var(--sans);isolation:isolate}
+body.office [data-space],.spot-mobile{display:none}
+.tradeBrand .spot-top{width:min(68%,780px)}
+.spot-leader{margin-top:26px}
+.spot-inline{margin:32px auto;clear:both}
+.spot-sidebar{margin:24px auto}
+.spot-tower{margin-bottom:28px}
+.spot-bottom.wrap{margin:8px auto 40px}
+.spot .adNotice{display:none;letter-spacing:.13em;color:var(--muted);text-transform:uppercase;font-size:.75rem;text-align:center;padding-bottom:5px}
+.spot.paid .adNotice{display:block}
+.spot a.creative:where(:not(.demo)){--base:var(--navy);position:relative;isolation:isolate;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:clamp(16px,2.6cqw,34px);min-height:98px;overflow:hidden;color:#fff;text-decoration:none;background:var(--base);text-align:left}
+.creative>img,.creative:before{display:block;position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover}
+.creative:before{content:'';background:linear-gradient(90deg,#01133dfa 1%,#01133ddf 37%,#01133d66 71%,#01133d80);z-index:-1}
+.pitch{display:grid;gap:.44em;min-width:0;overflow-wrap:anywhere}
+.pitch small{font-weight:bold;letter-spacing:.13em;font-size:.75rem;text-transform:uppercase;color:#83f3d8;line-height:1.35}
+.pitch strong{font-size:clamp(1.15rem,3.1cqw,2rem);letter-spacing:-.032em;line-height:1.1;max-width:29em;text-wrap:balance}
+.creative .response{padding:.76em 1.15em;display:block;background:var(--blue);color:#fff;font-size:clamp(.84rem,2cqw,.98rem);font-weight:700;flex-shrink:0;max-width:44%;overflow-wrap:anywhere;text-align:center;border-radius:2px}
+.creative:hover .response{background:var(--blue-deep)}
+.spot-top a.creative:where(:not(.demo)){min-height:87px;padding:14px 3%}
+.spot-top .creative:before{background:linear-gradient(90deg,#01133df5,#01133de0 25%,#01133d1c 72%)}
+.spot-top .commercial:before{background:linear-gradient(90deg,#01133dfa 1%,#01133ddf 37%,#01133d80)}
+.spot-leader a.house{background:var(--paper);color:var(--navy);border-left:5px solid var(--teal);min-height:124px}
+.spot-leader .house img{left:auto;width:49%;object-position:50% 45%}
+.spot-leader .house:before{background:linear-gradient(90deg,var(--paper) 52%,#f3f6fc00 79%)}
+.spot-leader .house small{color:var(--teal-ink)}
+.spot-leader .house strong{font-size:clamp(1.25rem,2.45cqw,2.15rem);max-width:24em}
+.spot-leader .house .response,.spot-inline .house .response{background:var(--blue)}
+.spot-leader .house:hover .response,.spot-inline .house:hover .response{background:var(--navy)}
+.spot-inline a.house{background:#e8effd;color:var(--navy);min-height:145px}
+.spot-inline .house:before{background:linear-gradient(100deg,#e8effd 42%,#e8effdcc 54%,transparent 90%)}
+.spot-inline .house small{color:var(--teal-ink)}
+.spot-inline .pitch{max-width:64%}
+.spot-sidebar a.creative:where(:not(.demo)),.spot-tower a.creative:where(:not(.demo)){flex-direction:column;justify-content:flex-end;align-items:flex-start;padding:25px 7%;min-height:clamp(260px,90cqw,362px)}
+.spot-tower a.creative:where(:not(.demo)){min-height:clamp(380px,180cqw,530px)}
+:is(.spot-tower,.spot-sidebar) .creative:before{background:linear-gradient(0deg,var(--navy) 1%,#01133dd9 45%,#01133d30 92%)}
+:is(.spot-tower,.spot-sidebar) .pitch strong{font-size:clamp(1.36rem,9cqw,1.85rem)}
+:is(.spot-tower,.spot-sidebar) .creative .response{max-width:100%;font-size:.95rem}
+.spot .cycle{position:absolute;top:0;right:0;z-index:1;font-size:.79rem;line-height:1.4;color:var(--blue);font-weight:bold;text-decoration:underline}
+.spot .creative.finished{padding:0;min-height:0;background:var(--paper)}
+.spot .finished:before{display:none}
+.spot .creative.finished>img{position:static;z-index:0;width:100%;height:auto;max-height:clamp(125px,28cqw,270px);object-fit:contain}
+.spot:is(.spot-tower,.spot-sidebar) .creative.finished>img{max-height:min(600px,88vh)}
+.spot-mobile .creative.finished>img{max-height:140px}
+.spot a.creative:where(:not(.demo)):focus-visible{outline-offset:2px}
+@container (max-width:620px){
+ .spot:not(.spot-sidebar,.spot-tower) a.creative:where(:not(.demo)):not(.finished){padding:14px;gap:12px;min-height:78px}
+ .pitch strong{font-size:1.1rem}
+ .creative .response{padding:10px 12px;font-size:.83rem;max-width:36%}
+ .pitch small{font-size:.75rem;letter-spacing:.07em}
+ .spot-leader .house strong{font-size:1.25rem}
+ .spot-leader .house:before{background:linear-gradient(90deg,var(--paper) 49%,#f3f6fcaa 67%,transparent 100%)}
+}
+@container (max-width:430px){
+ .spot:not(.spot-sidebar,.spot-tower,.spot-mobile) a.creative:where(:not(.demo)):not(.finished){align-items:flex-start;flex-direction:column;padding:18px;gap:15px}
+ .spot:not(.spot-sidebar,.spot-tower) .response{max-width:90%}
+ .spot-leader .house .pitch,.spot-inline .house .pitch{max-width:75%}
+ .spot-mobile .creative .response{max-width:36%}
+ .spot-mobile .pitch strong{font-size:1rem}
+ .spot-mobile .house .pitch small{display:none}
+ .spot-mobile .house:before{background:linear-gradient(90deg,var(--navy) 15%,#01133dab 72%,#01133d55)}
+}
+@media(max-width:730px){
+ .tradeBrand .spot-top{display:none}.spot-mobile.wrap{display:block;margin:13px auto 3px}
+ .spot-mobile.wrap a.house{min-height:60px}
+ .tradeBody .spot-leader{margin-top:0;order:-2}
+ .tradeBody .newsStream{order:-2}
+ .spot-bottom.wrap{margin-bottom:24px}
+ .spot-tower a.creative:where(:not(.demo)){min-height:300px}
+ .spot-tower,.spot-sidebar{max-width:460px}
+}
+@media print{[data-space]{display:none!important}}
+/* Private campaign desk */
+.campaignDesk{margin:35px auto 65px;min-height:50vh;font-size:1rem}
+.campaignDesk h1{color:var(--navy);font-size:clamp(2rem,4.8vw,3.15rem);margin-bottom:12px}
+.campaignDesk h2{font-size:1.5rem}
+.campaignDesk p{font-size:1rem;color:var(--muted);text-wrap:pretty}
+.managerBar,.barCaption,.adActions,.proofActions{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.managerBar{margin-bottom:26px}
+.campaignDesk .btn{border-radius:3px;min-height:43px;padding:10px 17px;font-size:.94rem}
+.metrics,.adGuide{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line)}
+.metrics>div{display:grid;gap:9px;padding:20px;background:var(--navy);color:white}
+.metrics strong{font-size:1.95rem;line-height:1.15;letter-spacing:-.032em}
+.metrics small{font-size:.94rem;font-weight:bold;color:#e8effd}
+.adGuide{margin:19px 0;background:var(--line);border:1px solid var(--line)}
+.adGuide>div{display:grid;gap:6px;align-content:start;background:var(--paper);padding:18px}
+.adGuide span,.adGuide small{color:#334561;font-size:.92rem}
+.adGuide small{font-size:.84rem}
+.adfilters{display:grid;grid-template-columns:minmax(180px,2fr) minmax(172px,1.15fr) repeat(2,minmax(158px,1fr)) auto auto;align-items:end;gap:12px;margin:26px 0 14px}
+.campaignDesk label{display:block;min-width:0;font-size:.93rem;font-weight:700;color:#334561}
+.campaignDesk :is(input,select){display:block;min-width:0;max-width:100%;width:100%;margin-top:7px;min-height:45px;padding:8px 11px;border:1px solid #bccae0;background:#fff;font:400 1rem var(--sans);border-radius:3px}
+.campaignDesk select{appearance:none;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='17' height='17' viewBox='0 0 24 24'%3E%3Cpath d='M5 9l7 7 7-7' fill='none' stroke='%23094935' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 10px center;padding-right:34px}
+.barCaption{color:var(--muted);font-size:.89rem;margin-bottom:16px}
+.barCaption button,.adActions button,.adScroll a,#testLink{font-weight:bold;color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+.adActions{justify-content:flex-start;font-size:.9rem;max-width:230px}
+.adScroll{overflow-x:auto;max-width:100%;padding-bottom:12px}
+.adScroll table{min-width:830px}.adScroll :is(th,td){padding:15px 10px}
+.adScroll :is(th,td):is(:nth-child(1),:nth-child(2),:last-child){text-align:left}
+.adScroll td:first-child{max-width:260px;overflow-wrap:anywhere}
+.adScroll small{display:block;margin-top:7px;color:var(--muted);font-size:.85rem}
+.adStatus{font-weight:bold;background:#e8effd;color:#334561;padding:3px 8px;font-size:.85rem}
+.adStatus.Live{background:#cbf7eb;color:var(--teal-ink)}.adStatus.Scheduled{background:#e8effd;color:var(--blue)}
+.adEmpty{padding:35px 20px;text-align:center;background:var(--paper);margin:10px 0 25px}
+.adEmpty p{margin:12px auto 17px;max-width:530px}
+.adDetails{border-top:1px solid #bccae0;padding:16px 0}
+.adDetails summary{cursor:pointer;font-weight:bold;font-size:1.13rem}
+.adDetails p{margin:12px 0;max-width:820px}
+#adForm{display:grid;gap:32px;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}
+.adFields fieldset{min-width:0;margin:0 0 26px;border:0;border-top:2px solid var(--teal);padding:18px 0 0;display:grid;gap:18px}
+.adFields legend{font-size:1.19rem;padding-right:14px;font-weight:bold}
+.fieldPair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.adFields p,.adProof p{font-size:.91rem;color:var(--muted)}
+.adProof{background:var(--paper);border:1px solid var(--line);position:sticky;top:80px;padding:24px;display:grid;gap:14px;min-width:0}
+.adProof h3{font-size:1.3rem}.adProof .spot{margin:0 auto}.adProof .spot:is(.spot-tower,.spot-sidebar){max-width:270px}
+.adProof .spot-tower a.creative:where(:not(.demo)){min-height:350px}
+.adProof .spot-mobile{display:block;max-width:360px}
+.adProof .spot .creative{cursor:default}
+.adProof .creative.finished img{max-height:32vh}
+.adProof .spot:not(.spot-tower,.spot-sidebar) .finished img{max-height:150px}
+.adProof .proofActions{justify-content:flex-start;border-top:1px solid var(--line);padding-top:20px}
+#adSample{min-width:0}.uploadNotice{border:1px dashed #8798b3;padding:42px 16px;text-align:center}
+#adError,[role=alert]{color:#bb2c37;font-weight:bold}#adError:empty{display:none}
+@media(max-width:1140px){.adfilters{grid-template-columns:repeat(3,minmax(0,1fr))}.adGuide{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:880px){#adForm{grid-template-columns:1fr;gap:0}.adProof{position:static}.adfilters,.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:550px){.adfilters,.fieldPair,.adGuide{grid-template-columns:1fr}.metrics>div{padding:12px}.metrics strong{font-size:1.5rem}.metrics small{font-size:.85rem}.adProof{padding:15px}.campaignDesk{margin-top:20px}.managerBar .row{flex-wrap:wrap}}
+

@@ -1,0 +1,194 @@
+/* Energy Connect Zambia · Trade publication */
+:root{--width:1230px;--edge:4.8vw;}
+body{color:var(--ink)}
+h1,h2,h3,.footbrand b,.desk h3,.recent b,.matches b,.menuGrid b{font-family:var(--sans);letter-spacing:-.033em}
+.serviceBar{background:var(--paper);border-top:3px solid var(--teal);color:#334561;font-size:.82rem}
+.serviceBar .wrap,.serviceBar nav,.serviceBar button,.tradeBrand,.billboard,.tradebar,.tradebar .desktop,.band,.issueLinks,.issueLinks>*,.leadLine,.leadLine span,.directions{display:flex;align-items:center}
+.serviceBar .wrap{min-height:34px;justify-content:space-between}
+.serviceBar nav{gap:23px}.serviceBar nav>*:hover,.band a:hover,.band button:hover{text-decoration:underline;text-underline-offset:3px}.serviceBar nav button{font-weight:700;gap:7px;color:var(--blue)}.serviceBar svg{width:16px;height:16px}
+.serviceBar .separator{background:#bccae0}.serviceBar #clock{margin-left:5px}
+.tradeBrand{justify-content:space-between;gap:28px;padding:16px 0}
+.tradeBrand .logo{display:block;flex:0 0 min(28%,340px);margin-left:-.75%}
+.tradeBrand .logo img{width:100%;height:auto}
+.footbrand a{margin:0;width:min(100%,245px)}
+.footbrand img{width:100%;height:auto}
+.tradeBrand .spot-top{min-width:0}
+.billboard{background:linear-gradient(90deg,#01133df5,#01133de0 25%,#01133d1c 72%),url(assets/solarline.webp) center 58%/cover;width:min(68%,780px);padding:14px 23px;min-height:87px;color:white;justify-content:space-between;gap:14px}
+.billboard strong{font:700 clamp(1.2rem,1.88vw,1.75rem)/1.1 var(--sans);letter-spacing:-.032em;display:block}
+.billboard small{display:block;margin-bottom:7px;color:#83f3d8;font-size:.76rem;font-weight:bold;text-transform:uppercase;letter-spacing:.13em}
+.billboard b{background:var(--blue);color:white;padding:11px 17px;font-size:.93rem;border-radius:2px}
+.billboard:hover b{background:var(--blue-deep)}
+.mobileRead,.quickBrief,.tradebar [data-act=menu]{display:none}
+header{background:var(--navy);border:none}
+.tradebar{height:54px;color:white}
+.tradebar .homeIcon{height:100%;width:58px;justify-content:center;background:#ffffff0b;color:white}
+.tradebar .homeIcon svg{width:23px;height:23px}
+.tradebar .homeIcon.active,.tradebar .homeIcon:hover,.tradebar .desktop a.active{background:var(--blue);color:white}
+.tradebar .desktop{gap:0;align-self:stretch;justify-content:flex-start}
+.tradebar .desktop a{font-size:.92rem;display:flex;color:white;letter-spacing:.014em;padding:0 clamp(13px,1.4vw,23px);border-right:1px solid #ffffff14;text-transform:uppercase;transition:background .18s}
+.tradebar .desktop a::after{display:none}
+.tradebar .desktop a:not(.active):hover,.tradebar .icon:hover,.tradebar .issueLink:hover{color:white;background:#ffffff22}
+.tradebar .rightTools{margin-left:auto;height:100%;gap:0}
+.tradebar .icon,.tradebar .issueLink{display:flex;color:white;border:0;height:100%;width:50px;border-radius:0;justify-content:center;order:initial}
+.tradebar .issueLink{width:auto;padding:0 18px;gap:9px;font-size:.94rem;text-decoration:none}
+.tradebar .issueLink span:last-child{display:block}
+.tradebar [data-act=search]{background:#000c29}
+.tradebar #badge{top:10px;right:10px}
+.tradebar [data-act=menu]{display:none}
+.dropmenu{color:var(--ink);background:white}
+.readingProgress{background:var(--teal)}
+#wire{background:#fff}
+.ribbon{height:51px;gap:16px}
+.wireLabel{background:transparent;border-right:1px solid #bccae0;font-size:.79rem;color:var(--blue);gap:9px}
+.belt a{font-weight:700;font-size:.91rem;letter-spacing:.002em}
+.belt a:after{background:var(--teal);margin-inline:22px}
+.tradeBody{padding-top:20px;padding-bottom:50px}
+.tradeTop{display:grid;grid-template-columns:minmax(0,2.43fr) minmax(0,1fr);gap:clamp(22px,2.3vw,34px)}
+.tradeTop.second{margin-top:32px;align-items:start}
+.tradeTop .hero{min-height:0;height:100%;position:relative;overflow:hidden;isolation:isolate;background:var(--navy);display:block;padding:0;color:white}
+.leadPicture,.leadPicture:after,.leadPicture img{display:block;position:absolute;inset:0;width:100%;height:100%}
+.leadPicture:after{content:"";background:linear-gradient(0deg,#00091efa 0%,#000d2dbf 19%,#0014384d 54%,transparent 80%),linear-gradient(90deg,#01133d1a,transparent)}
+.leadPicture img{object-position:var(--pos) center;animation:showImage .55s ease both}
+@keyframes showImage{from{opacity:.54;transform:scale(1.018)}}
+.leadInfo{position:absolute;bottom:71px;left:4.4%;right:5%;animation:showType .45s both;pointer-events:none}
+.leadInfo a{pointer-events:auto}
+.leadLine{gap:15px}
+.leadInfo .topicMark,.topics a{background:var(--teal);color:var(--navy);text-transform:uppercase;letter-spacing:.065em;font-weight:700;font-size:.76rem;padding:5px 10px;border-radius:1px}
+.leadLine span{font-size:.86rem;gap:6px;color:#fff}
+.leadLine svg{width:15px;height:15px}
+.hero .leadInfo h1{font-size:clamp(2.15rem,3.35vw,3.18rem);line-height:1.06;max-width:18em;margin:13px 0 10px;font-weight:700;text-wrap:balance;letter-spacing:-.043em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.hero .leadInfo p{font:400 clamp(1rem,1.25vw,1.14rem)/1.42 var(--sans);max-width:635px;color:#f7faff;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-wrap:pretty}
+.hero .pageControls{position:absolute;left:4.4%;bottom:19px;right:4%;gap:12px;margin:0}
+.hero .pageControls .icon,.hero .toggleMotion{color:white;border:1px solid #ffffff80;border-radius:50%;height:36px;width:36px}
+.hero .toggleMotion{border:none;width:28px}
+.hero .pageControls .directions{margin-left:auto;gap:9px}
+.directions .icon svg{width:20px;height:20px}
+.hero .pageControls button:hover{background:#ffffff22}
+.hero .dots button{width:36px}
+.hero .dots button:after{background:#ffffff80;height:4px}
+.hero .dots .current:after,.quiet .hero .dots .current:after{background:var(--teal)}
+.hero .dots .current:before{position:absolute;content:"";top:11px;height:4px;left:0;width:var(--progress,0%);background:white;z-index:2}
+.hero .bookmark{top:18px;right:20px;background:#01133d77;color:white;backdrop-filter:blur(6px);border:1px solid #ffffff75}
+.hero .bookmark:hover{background:var(--blue-deep)}
+.tradeBody .band,.layout .railTitle,.tradeAside .railTitle,.briefGrid .railTitle{display:flex;align-items:center;gap:14px;border:0;margin:0 0 17px}
+.band:after,.railTitle:after{content:'';flex:1;min-width:22px;height:9px;background:repeating-linear-gradient(-55deg,var(--line),var(--line) 1px,transparent 1px,transparent 4px)}
+.band h2,.railTitle span{font:700 clamp(1rem,1.36vw,1.21rem)/1.28 var(--sans);color:var(--navy);text-transform:uppercase;letter-spacing:.018em;white-space:nowrap;padding:0 0 0 10px;border-left:4px solid var(--teal);background:none}
+.band>*:nth-child(2){order:3}
+.band>a,.band>button,.band>span{font-size:.865rem;font-weight:700;color:var(--blue)}
+.issueBox .band span{font-size:.79rem;color:var(--muted);font-weight:400}
+.issueBox .band{margin:0 0 13px;gap:10px}
+.coverShelf{background:#e8effd;display:flex;justify-content:center;padding:13px;box-shadow:inset 0 0 0 1px var(--line);overflow:hidden}
+.coverShelf button{width:81%;box-shadow:2px 2px 0 #f7faff,4px 3px 0 #bccae0,6px 7px 13px #01133d46;transition:transform .25s}
+.coverShelf button:hover{transform:translateY(-2px)}
+.coverShelf img{width:100%;aspect-ratio:1/1.414}
+.issueLinks{height:46px;background:var(--navy);color:white;font-weight:700;font-size:.94rem}
+.issueLinks>*{flex:1;justify-content:center;gap:8px;height:100%}
+.issueLinks a{background:var(--blue);flex:0 0 28%;border-left:1px solid #ffffff42;font-size:.86rem}
+.issueLinks svg{width:19px;height:19px}
+.issueLinks>*:hover{background:var(--blue-deep)}
+.tradeBody .item,.layout .item{gap:20px;grid-template-columns:36% 1fr;padding-bottom:21px;margin-bottom:21px}
+.tradeBody .item .thumb a,.layout .item .thumb a{aspect-ratio:1.56}
+.item h2{font-family:var(--sans);font-weight:bold;font-size:clamp(1.26rem,1.7vw,1.64rem);letter-spacing:-.028em;line-height:1.17}
+.item p,.newsBlock p,.dataJournal p,.newsletter p,.briefItem p{font:400 1rem/1.48 var(--sans);color:#334561}
+.item .topics a,.item .topics span{padding:2px 7px;color:white;background:var(--blue);border:0;margin:0;font-size:.75rem;letter-spacing:.01em;text-transform:none}
+.item .topics span{background:#e8effd;color:var(--navy)}
+.item .topics a:hover{background:var(--blue-deep)}
+.stamp{font-size:.81rem}
+.newsStream .item:last-child{margin:0}
+.tradeAside .newsletter,.rightcol .newsletter{padding:20px;background:var(--paper);border-top:3px solid var(--teal)}
+.signup input{border-radius:2px}
+.tradeAside .briefLink{margin:25px 0;padding:22px 0;border-block:1px solid var(--line)}
+.tradeAside .briefLink b,.ad b,.recent b,.matches b{font-family:var(--sans)}
+.tradeAside .ad{min-height:320px;margin-top:25px;background-position:30% center}
+.ad span{background:var(--blue)}
+.tradeBody .highlights,.tradeBody .beatSection{margin-top:36px}
+.tradeBody .highGrid .newsBlock h3,.tradeBody .paperMini h3{font-family:var(--sans)}
+.tradeBody .highGrid .newsBlock h3{font-size:1.33rem}
+.tradeBody .dataJournal{border-block:1px solid var(--line)}
+.tradeBody .beatGrid .paperMini{align-items:center}
+.layout{grid-template-columns:minmax(0,21fr) minmax(0,54fr) minmax(0,23fr);margin-top:25px;gap:clamp(20px,2.2vw,32px)}
+.layout .feed{grid-area:1/2}.layout .leftcol{grid-area:1/1}.layout .rightcol{grid-area:1/3}
+.leftcol .ad{margin-top:0;margin-bottom:28px;min-height:420px}
+.crumbs{display:block}.layout .feedTitle{font-size:2.1rem;letter-spacing:-.04em}
+.layout .item{gap:16px}
+.layout .item h2{font-size:clamp(1.25rem,1.6vw,1.52rem)}
+.layout .item .thumb a{aspect-ratio:1.38}
+.article h1,.info h1,.daily h1{letter-spacing:-.042em}
+.article .lead{font:400 1.25rem/1.55 var(--sans)}
+.copy>p:first-child:first-letter{font:inherit;float:none;margin:0}
+footer{background:var(--paper);border-top:4px solid var(--teal)}
+/* The website edition tile uses the current identity over the print masthead. */
+.coverShelf button,.edition .cover{position:relative}
+.coverShelf button::before,.edition .cover::before{content:"";position:absolute;inset:0 auto auto 0;width:62%;height:19.4%;background:white url(assets/energy-connect-zambia.webp) 70% center / 93% auto no-repeat}
+.coverShelf button::after,.edition .cover::after{content:"";position:absolute;top:19.1%;left:0;right:0;height:.85%;background:linear-gradient(90deg,var(--blue) 55%,var(--teal) 55%)}
+@media(max-width:1140px){
+.serviceBar nav{gap:14px}.serviceBar #clock{display:none}
+.tradebar .desktop a{font-size:.835rem;padding-inline:13px}.tradebar .issueLink{padding:0 13px}
+.tradebar .icon{width:40px}.tradebar .homeIcon{width:46px}
+.tradeBody .band{gap:9px}.issueBox .band:after{display:none}.issueBox .band{justify-content:space-between}
+.coverShelf button{width:91%}
+.layout{grid-template-columns:20fr minmax(0,55fr) 25fr;gap:18px}.leftcol .ad{min-height:380px;padding-inline:14px}.leftcol .ad b{font-size:1.4rem}.rightcol .newsletter{padding:15px}
+.layout .item{grid-template-columns:33% 1fr}.layout .item .thumb a{aspect-ratio:1.13}
+}
+@media(max-width:1000px){
+.tradebar .desktop a{padding-inline:11px;font-size:.78rem}
+.tradebar .issueLink span:last-child{display:none}
+.tradebar .issueLink{padding-inline:10px}
+.billboard{width:70%;padding:15px}.billboard b{font-size:.84rem;padding-inline:12px}
+.tradeBrand{gap:18px;padding:12px 0}.billboard{min-height:73px}
+.tradeTop{grid-template-columns:minmax(0,2.18fr) minmax(240px,1fr);gap:20px}
+.issueBox .band span{font-size:.745rem}.issueBox .band h2{font-size:.92rem}
+.hero .leadInfo h1{font-size:1.96rem}.hero .leadInfo p{font-size:1rem}
+.tradeBody .item{grid-template-columns:33% 1fr;gap:13px}
+.tradeBody .item .thumb a{aspect-ratio:1.18}
+.layout{grid-template-columns:minmax(0,2.1fr) minmax(0,1fr);gap:24px}
+.layout .feed{grid-area:1/1/3/2}.layout .rightcol{grid-area:1/2}.layout .leftcol{grid-area:2/2}
+.layout .leftcol .ad{display:flex}
+}
+@media(max-width:895px){
+.tradebar .desktop{display:none}.tradebar [data-act=menu]{display:flex;margin-right:6px}
+.quickBrief{display:flex;font-size:.93rem;font-weight:bold;padding:0 16px}
+.tradebar .rightTools .issueLink span:last-child{display:block}
+.serviceBar nav a[href="/about"]{display:none}
+}
+@media(max-width:730px){
+:root{--edge:4.8vw}
+.serviceBar .wrap{min-height:31px}.serviceBar .place{font-size:.73rem}.serviceBar nav>a:not(.kitLink){display:none}.serviceBar nav button{font-size:.78rem}
+.tradeBrand{padding:11px 0;gap:12px}.tradeBrand .logo{flex:0 1 220px;min-width:0;margin-left:-1.5%}.tradeBrand .mobileRead{flex:none}.tradeBrand .billboard{display:none}.mobileRead{display:flex;font-size:.87rem;padding:0 14px;min-height:39px;gap:8px}
+.tradebar{height:45px}.tradebar .homeIcon{width:39px}.tradebar .homeIcon svg{width:20px}.tradebar .rightTools .issueLink{display:none}
+.tradebar .rightTools .icon{display:flex}
+.ribbon{height:42px;gap:9px}.belt a{font-size:.86rem}.wireLabel{font-size:.74rem}
+.tradeBody{padding-top:13px}
+.tradeTop{display:contents}
+.tradeBody{display:flex;flex-direction:column;gap:25px}
+.tradeBody .hero{height:clamp(385px,83vw,465px);flex:none;order:-3}
+.tradeBody .newsStream{order:-2}.tradeBody .issueBox{order:-1}
+.hero .leadInfo{bottom:58px;left:5%;right:5%}
+.hero .leadInfo h1{font-size:clamp(1.75rem,6.7vw,2.2rem);margin:10px 0}
+.hero .leadInfo p{font-size:.94rem;line-height:1.4;-webkit-line-clamp:3}
+.hero .pageControls{bottom:12px;left:5%;right:5%}.hero .dots button{width:24px}
+.hero .leadLine{gap:9px}.leadLine span{font-size:.76rem}.leadInfo .topicMark{font-size:.69rem;padding:4px 8px}
+.hero .bookmark{right:13px;top:13px}
+.issueBox .band h2{font-size:1.05rem}.issueBox .band span{font-size:.88rem}
+.coverShelf button{max-width:240px}
+.tradeAside .ad{min-height:255px}.tradeBody .highlights,.tradeBody .beatSection,.tradeBody .dataJournal{margin:0}
+.tradeBody .band{margin-bottom:14px}.tradeBody .highGrid .newsBlock{flex-direction:row;justify-content:flex-start;border:0;border-bottom:1px solid var(--line);padding:15px 0}
+.tradeBody .highGrid .newsBlock h3{font-size:1.19rem}
+.tradeBody .beatSection .band{flex-wrap:wrap}.tradeBody .tabs{width:100%;justify-content:space-between}
+.layout{display:flex;flex-direction:column}.layout .feed{order:-1}.layout .leftcol .ad{min-height:275px}
+.tradeBody .item,.layout .item{display:grid;grid-template-columns:33% 1fr;gap:13px;margin-bottom:16px;padding-bottom:16px}
+.item .topics span{display:none}
+.tradeBody .item .thumb,.layout .item .thumb{margin:0}
+.item .thumb .bookmark{width:27px;height:27px;top:6px;right:6px}.item .thumb svg{width:15px;height:15px}
+.tradeBody .item .thumb a,.layout .item .thumb a{aspect-ratio:.99}
+.item .stamp{font-size:.75rem;line-height:1.35}
+.tradeBody .item h2,.layout .item h2{font-size:1.13rem;line-height:1.2;margin:6px 0}
+.item p{display:none}.layout .item p{display:-webkit-box;-webkit-line-clamp:2;margin-top:6px}
+.railTitle span,.band h2{font-size:1.05rem}
+}
+@media(max-width:435px){
+.serviceBar .place{font-size:0;gap:0}.serviceBar .place #localdate{font-size:.765rem}.serviceBar .pin,.serviceBar .separator{display:none}
+.hero .dots button{width:18px}.hero .pageControls{gap:6px}.hero .pageControls .icon{width:32px;height:32px}
+.tradeBody .beatSection .tabs{gap:7px;font-size:.79rem}.quickBrief{padding:0 10px;font-size:.85rem}
+}
+@media(prefers-reduced-motion:reduce){.leadPicture img,.leadInfo{animation:none}}
