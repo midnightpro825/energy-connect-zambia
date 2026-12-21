@@ -11,7 +11,10 @@ export const sections:Record<string,[string,string]>={
  '/electricity':['Electricity','News and features on Zambia’s electricity supply, renewables, energy storage and industrial power demand.'],
  '/infrastructure':['Power infrastructure','Follow Zambia’s transmission lines, substations and regional grid connections.'],
  '/investment':['Power investment','Read about investors, lending, project costs and financing for power projects in Zambia.'],
- '/about':['About us','Energy Connect Zambia covers the people who build, buy and finance electricity in Zambia and Southern Africa.']
+ '/about':['About us','Energy Connect Zambia covers the people who build, buy and finance electricity in Zambia and Southern Africa.'],
+ '/privacy':['Privacy Policy','How Hillview Investment Ltd collects, uses and protects your personal information.'],
+ '/terms':['Terms and Conditions','Terms governing use of Energy Connect Zambia Magazine, website, digital edition and advertising services.'],
+ '/disclaimer':['Disclaimer','Important information about the content published by Energy Connect Zambia Magazine.']
 };
 export type Post={id:number;when:number;title:string;deck:string;body:string;cat:string;img:string;daily?:boolean;source?:string;also?:string;publisher?:string;credit?:string;featured?:boolean};
 type Story={path:string;title:string;deck:string;cat:string;img:string;body:string[];date?:number;daily?:boolean;credit?:string;links:string[][]};

@@ -34,7 +34,16 @@ export async function publish(request:Request){
   __CONTENT__:story?fullStory(story):listing(title,desc,group.slice(start,start+10),next),
   __SITE_STATE__:JSON.stringify({...state,...print,section:story?'story':section,page,storyPath:story?.path}).replaceAll('<','\\u003c')
  };
- const html=shell.replace(/__(?:MANAGER_LOGIN|META|CONTENT|SITE_STATE)__/g,k=>pieces[k]);
+ // Legal pages (privacy, terms, disclaimer)
+const legalMap: Record<string, string> = { '/privacy': privacyContent, '/terms': termsContent, '/disclaimer': disclaimerContent };
+let legalHtml = '';
+if (legalMap[path]) {
+  const [t, d] = sections[path];
+  legalHtml = <section class="wrap info"><h1></h1><p class="lead"></p><div class="copy legal"></div></section>;
+  pieces['__META__'] = metadata(path, t, d);
+  pieces['__CONTENT__'] = legalHtml;
+}
+const html=shell.replace(/__(?:MANAGER_LOGIN|META|CONTENT|SITE_STATE)__/g,k=>pieces[k]);
  return new Response(html,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff','Referrer-Policy':'strict-origin-when-cross-origin'}});
 }
 export function robots(){
