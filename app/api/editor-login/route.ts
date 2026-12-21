@@ -16,7 +16,7 @@ function editorToken(email: string): string {
 }
 
 export async function POST(req: NextRequest) {
-  const body = await req.json().catch(() => null);
+  const body: any = await req.json().catch(() => null);
   const email = (body?.email ?? '').trim().toLowerCase();
   if (!email || !editorEmails().includes(email)) {
     return Response.json({ error: 'Not an editor email.' }, { status: 403 });

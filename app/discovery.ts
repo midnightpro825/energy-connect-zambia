@@ -1,7 +1,7 @@
 import print from './print.json';
 
 export const brand='Energy Connect Zambia Magazine';
-export const base='https://energy-connect-zambia.partedflare1.chatgpt.site';
+export const base='https://www.energyconnectzambia.com';
 export const escape=(s:unknown)=>String(s??'').replace(/[\x00-\x08\x0b\x0c\x0e-\x1f]/g,'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;");
 export const iso=(t:number)=>new Date(t).toISOString();
 export const pathFor=(id:number,title:string)=>'/news/'+id+'-'+(title.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').slice(0,88).replace(/^-+|-+$/g,'')||'story');
@@ -28,7 +28,7 @@ export function stories(posts:Post[]):Story[]{
 }
 export const picture=(img:string)=>img.startsWith('photo-')?'/api/photo?id='+img:'/assets/'+img+'.webp';
 const card=(img:string)=>base+(img.startsWith('photo-')?picture(img):'/cards/'+img+'.jpg');
-const publisher={'@type':'NewsMediaOrganization','@id':base+'/#publisher',name:brand,url:base+'/',logo:{'@type':'ImageObject',url:base+'/assets/energy-connect-zambia.webp'},email:'labrakainvestments@gmail.com',telephone:'+260962683271'};
+const publisher={'@type':'NewsMediaOrganization','@id':base+'/#publisher',name:brand,url:base+'/',logo:{'@type':'ImageObject',url:base+'/assets/energy-connect-zambia.webp'},email:'info@energyconnectzambia.com',telephone:'+260962683271'};
 const meta=(k:string,v:string)=>'<meta '+(k.startsWith('og:')||k.startsWith('article:')?'property':'name')+'="'+k+'" content="'+escape(v)+'">';
 export function metadata(path:string,title:string,description:string,s?:Story,lead='solarline'){
  const url=base+path;

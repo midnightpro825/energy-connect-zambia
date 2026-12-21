@@ -5,6 +5,7 @@ const shell = fs.readFileSync(path.join(process.cwd(), 'app', 'magazine.html'), 
 import print from './print.json';
 import {edition} from './news';
 import {base,fullStory,listing,metadata,sections,stories,feed,picture} from './discovery';
+import { privacyContent, termsContent, disclaimerContent } from './legal';
 
 const missing=()=>new Response('<!doctype html><html lang="en"><title>Story unavailable | Energy Connect Zambia</title><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="/style.css"><main class="wrap info"><h1>Story unavailable</h1><p>This page could not be found. The article may have been withdrawn.</p><a class="btn" href="/news">Read latest news</a></main></html>',{status:404,headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store'}});
 export async function publish(request:Request){
@@ -36,10 +37,9 @@ export async function publish(request:Request){
  };
  // Legal pages (privacy, terms, disclaimer)
 const legalMap: Record<string, string> = { '/privacy': privacyContent, '/terms': termsContent, '/disclaimer': disclaimerContent };
-let legalHtml = '';
 if (legalMap[path]) {
   const [t, d] = sections[path];
-  legalHtml = <section class="wrap info"><h1></h1><p class="lead"></p><div class="copy legal"></div></section>;
+  const legalHtml = '<section class="wrap info"><h1>' + t + '</h1><p class="lead">' + d + '</p><div class="copy legal">' + legalMap[path] + '</div></section>';
   pieces['__META__'] = metadata(path, t, d);
   pieces['__CONTENT__'] = legalHtml;
 }
