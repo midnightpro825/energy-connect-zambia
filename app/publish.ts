@@ -29,7 +29,7 @@ export async function publish(request:Request){
  const start=(page-1)*10;
  const lead=story?.img||(!section?state.posts.find((p:{featured?:boolean})=>p.featured)?.img||'engineers':group[start]?.img||'solarline');
  const pieces:Record<string,string>={
-  __MANAGER_LOGIN__:chatGPTSignInPath('/?manage=campaigns'),
+  __MANAGER_LOGIN__:'/editor-login',
   __META__:metadata(canonical,title,desc,story,lead)+'\n<link rel="preload" href="'+picture(lead)+'" as="image">',
   __CONTENT__:story?fullStory(story):listing(title,desc,group.slice(start,start+10),next),
   __SITE_STATE__:JSON.stringify({...state,...print,section:story?'story':section,page,storyPath:story?.path}).replaceAll('<','\\u003c')

@@ -24,6 +24,6 @@ export async function POST(req:Request){
  const code=(req as Request & {cf?:{country?:string}}).cf?.country;
  const country=code&&/^[A-Z]{2}$/.test(code)?code:'Unknown';
  const values=[day(),action,section,channel,device,country];
- await db().prepare('INSERT INTO readership (bucket,day,action,section,channel,device,country,total) VALUES(?,?,?,?,?,?,?,1) ON CONFLICT(bucket) DO UPDATE SET total=total+1').bind(values.join('|'),...values).run();
+ await db().prepare('INSERT INTO readership (bucket,day,action,section,channel,device,country,total) VALUES(?,?,?,?,?,?,?,1) ON CONFLICT(bucket) DO UPDATE SET total=readership.total+1').bind(values.join('|'),...values).run();
  return reply({ok:true});
 }
