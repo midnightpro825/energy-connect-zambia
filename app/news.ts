@@ -75,7 +75,7 @@ export const db = (): D1Shim => ({
   async batch<T = any>(statements: any[]): Promise<QueryResult<T>[]> {
     const results: QueryResult<T>[] = [];
     for (const st of statements) {
-      const r = await st.all<T>();
+      const r = await st.all();
       results.push(r);
     }
     return results;
