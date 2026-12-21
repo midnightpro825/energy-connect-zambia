@@ -40,7 +40,11 @@ function bindToPg(sql: string): { text: string; placeholders: number } {
   return { text, placeholders: i };
 }
 
-function makeStatement(sql: string, params: any[] = []) {
+function makeStatement(sql: string, params: any[] = []): {
+  first: <T = any>() => Promise<T | null>;
+  all: <T = any>() => Promise<QueryResult<T>>;
+  run: () => Promise<{ success: boolean }>;
+} {
   const translated = translateSql(sql);
   const { text } = bindToPg(translated);
   return {
