@@ -1,5 +1,7 @@
 import {chatGPTSignInPath} from './chatgpt-auth';
-import shell from './magazine.html?raw';
+import fs from 'fs';
+import path from 'path';
+const shell = fs.readFileSync(path.join(process.cwd(), 'app', 'magazine.html'), 'utf-8');
 import print from './print.json';
 import {edition} from './news';
 import {base,fullStory,listing,metadata,sections,stories,feed,picture} from './discovery';
