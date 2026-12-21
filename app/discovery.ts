@@ -3,7 +3,7 @@ import print from './print.json';
 export const brand='Energy Connect Zambia Magazine';
 export const base='https://www.energyconnectzambia.com';
 export const escape=(s:unknown)=>String(s??'').replace(/[\x00-\x08\x0b\x0c\x0e-\x1f]/g,'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;");
-export const iso=(t:number)=>new Date(t).toISOString();
+export const iso=(t:number)=>new Date(Number(t)).toISOString();
 export const pathFor=(id:number,title:string)=>'/news/'+id+'-'+(title.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').slice(0,88).replace(/^-+|-+$/g,'')||'story');
 export const sections:Record<string,[string,string]>={
  '/':[brand,'Read the latest news and analysis on electricity, power infrastructure and investment in Zambia and Southern Africa.'],

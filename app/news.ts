@@ -156,13 +156,13 @@ export async function edition(edit = false) {
     .sort((a, b) => b.published! - a.published!)
     .map((row) => {
       const p = JSON.parse(row.story);
-      return { ...p, id: row.id, when: row.published, path: pathFor(row.id, p.title) };
+      return { ...p, id: row.id, when: Number(row.published), path: pathFor(row.id, p.title) };
     });
   if (!full) return { lastCheck, owner, posts };
   const entries = results.map((row) => ({
     id: row.id,
-    modified: row.modified,
-    published: row.published,
+    modified: Number(row.modified),
+    published: row.published == null ? null : Number(row.published),
     changes: !!row.draft,
     story: JSON.parse(row.draft || row.story),
   }));
