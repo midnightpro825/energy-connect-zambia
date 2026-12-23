@@ -12,7 +12,7 @@
  .serviceBar .kitLink,.serviceBar nav button{min-height:38px}
 }
 .tradebar{height:clamp(78px,6vw,88px)}
-.tradebar .logo{width:clamp(164px,14.75vw,210px)}
+.tradebar .logo{width:auto;height:100%;display:flex;align-items:center}
 .tradebar .rightTools .issueLink{border-radius:5px}
 body[data-section=home] #bannerDock>.spot{max-width:none;width:100%;margin:15px auto}
 .sponsorShow{
@@ -168,7 +168,7 @@ body[data-section=home] #bannerDock>.spot{max-width:none;width:100%;margin:15px 
 .tradeBody .highlights .newsBlock{background:transparent}
 @media(min-width:731px) and (max-width:1050px){
  .tradebar{gap:15px;height:74px}
- .tradebar .logo{width:166px}
+ .tradebar .logo{width:auto;height:100%;display:flex;align-items:center}
  .shelfTabs{gap:18px}.shelfTabs button{font-size:1.04rem;gap:5px}
  .shelfTabs .newsMark{width:17px}
  .frontRow .hero .leadInfo h1{font-size:clamp(2rem,4.12vw,2.6rem)}
@@ -186,7 +186,7 @@ body[data-section=home] #bannerDock>.spot{max-width:none;width:100%;margin:15px 
 @media(max-width:730px){
  :root{--edge:4vw}
  .tradebar{gap:6px;height:66px}
- .tradebar .logo{width:clamp(137px,39vw,174px)}
+ .tradebar .logo{width:auto;height:100%;display:flex;align-items:center}
  .tradebar .rightTools .issueLink{margin-left:4px}
  .serviceBar .wrap{min-height:30px}
  .ribbon{height:38px;gap:9px}
@@ -216,7 +216,7 @@ body[data-section=home] #bannerDock>.spot{max-width:none;width:100%;margin:15px 
  .tradeBody .highlights .highGrid .newsBlock h3{font-size:clamp(1.04rem,4vw,1.24rem)}
 }
 @media(max-width:365px){
- .tradebar{height:61px;gap:3px}.tradebar .logo{width:39vw}
+ .tradebar{height:61px;gap:3px}.tradebar .logo{width:auto;height:100%;display:flex;align-items:center}
  .shelfTabs{gap:17px}.shelfTabs .newsMark{width:16px}
  .tradeBody .highlights .band{gap:5px}
  .tradeBody .highlights .band h2{font-size:1.28rem}
