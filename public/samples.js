@@ -49,7 +49,7 @@ function samplesPage(){
  return `<div class="wrap sampleGallery">
  <div class="sampleHeading"><div><a href="#advertise" class="kicker">Advertise with us</a>
  <h1>Sample adverts</h1><p>12 homepage placements with fictional brands. Select an advert to see how the space works.</p></div>
- <a class="btn" href="/media-kit.pdf?v=2027-3" target="_blank" rel="noopener" aria-label="View 2027 media kit (PDF, opens in a new tab)">View 2027 media kit (PDF)</a></div>
+ <a class="btn" href="/media-kit.pdf?v=2027-4" target="_blank" rel="noopener" aria-label="View 2027 media kit (PDF, opens in a new tab)">View 2027 media kit (PDF)</a></div>
  <div class="showcase">${piece('top')}${piece('mobile')}${piece('leader')}${piece('tower')}${piece('sidebar')}${piece('inline')}${piece('features')}${piece('projects')}${piece('industry')}${piece('explore')}${piece('power')}${piece('bottom')}</div></div>`;
 }
 document.addEventListener('click',e=>{
