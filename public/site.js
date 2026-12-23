@@ -167,6 +167,16 @@ function feature(i){
  }
 }
 function render(){
+ const legalSection = server.section;
+ if (legalSection === 'privacy' || legalSection === 'terms' || legalSection === 'disclaimer') {
+  search.close(); reader.close(); menu(false);
+  document.body.dataset.section = legalSection;
+  mountPlacements(legalSection);
+  recordPage(legalSection);
+  update();
+  window.scrollTo(0, 0);
+  return;
+ }
  const [r,arg]=server.section?[server.section,String(server.page)]:location.hash.slice(1).split('/');
  const s=r==='story'?stories.find(q=>server.storyPath?url(q)===server.storyPath:q.slug===arg):null;
  if(!server.section&&s){location.replace(url(s));return}
