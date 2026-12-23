@@ -119,7 +119,7 @@ header{background:var(--navy);border:none}
 footer{background:var(--paper);border-top:4px solid var(--teal)}
 /* The website edition tile uses the current identity over the print masthead. */
 .coverShelf button,.edition .cover{position:relative}
-.coverShelf button::before,.edition .cover::before{content:"";position:absolute;inset:0 auto auto 0;width:62%;height:19.4%;background:white url(assets/energy-connect-zambia.webp) 70% center / 93% auto no-repeat}
+.coverShelf button::before,.edition .cover::before{content:"";position:absolute;inset:0 auto auto 0;width:62%;height:19.4%;background:white url(assets/energy-connect-zambia.jpg) 70% center / 93% auto no-repeat}
 .coverShelf button::after,.edition .cover::after{content:"";position:absolute;top:19.1%;left:0;right:0;height:.85%;background:linear-gradient(90deg,var(--blue) 55%,var(--teal) 55%)}
 @media(max-width:1140px){
 .serviceBar nav{gap:14px}.serviceBar #clock{display:none}

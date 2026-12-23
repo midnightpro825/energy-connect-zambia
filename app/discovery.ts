@@ -28,7 +28,7 @@ export function stories(posts:Post[]):Story[]{
 }
 export const picture=(img:string)=>img.startsWith('photo-')?'/api/photo?id='+img:'/assets/'+img+'.webp';
 const card=(img:string)=>base+(img.startsWith('photo-')?picture(img):'/cards/'+img+'.jpg');
-const publisher={'@type':'NewsMediaOrganization','@id':base+'/#publisher',name:brand,url:base+'/',logo:{'@type':'ImageObject',url:base+'/assets/energy-connect-zambia.webp'},email:'info@energyconnectzambia.com',telephone:'+260962683271'};
+const publisher={'@type':'NewsMediaOrganization','@id':base+'/#publisher',name:brand,url:base+'/',logo:{'@type':'ImageObject',url:base+'/assets/energy-connect-zambia.jpg'},email:'info@energyconnectzambia.com',telephone:'+260962683271'};
 const meta=(k:string,v:string)=>'<meta '+(k.startsWith('og:')||k.startsWith('article:')?'property':'name')+'="'+k+'" content="'+escape(v)+'">';
 export function metadata(path:string,title:string,description:string,s?:Story,lead='solarline'){
  const url=base+path;
